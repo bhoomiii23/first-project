@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+<h1 id="numm" ></h1>
+<h1 id="sub" ></h1>
+<button onclick="concat()">concat</button>
+<button onclick="rep()">replace</button>
+<h1 id="or"></h1>
+<h1 id="ani"></h1>
+<button onclick="myFunction()">Try it</button>
+<p id="demo">Hello World!</p>
+<h1 id="in"></h1>
+<h1 id="ma"></h1>
+<h1 id="mi"></h1>
+
+<h1 id="inx"></h1>
+<h1 id="onn"></h1>
+<h1 id="no"></h1>
+
+
+<h1 id="dem"></h1>
+<h1 id="mo"></h1>
+      <!-- <script>
+        let num1 = parseInt(prompt("10"));
+        let num2 = parseInt(prompt("enter no"));
+        let add = num1+num2;
+        let sub = num2-num1;
+    
+        document.getElementById("numm").innerHTML = add;
+
+        document.getElementById("sub").innerHTML = sub;
+        
+
+    </script> -->
+
+  <!-- <script>
+
+        let day = 2;
+        switch(day){
+            case 1:
+                document.write("monday");
+                break;
+            case 2:
+                document.write("tuesday");
+                break;
+             case 3:
+                document.write("wednesday");
+                break;
+            default :
+                document.write("invalid day number");
+
+        }
+
+        let alpha = prompt('Enter any letter')
+
+        switch(alpha){
+            case 'a':
+            case 'e':
+            case 'i':
+            case 'o':
+            case 'u':
+                document.getElementById("res").innerHTML = "vowel";
+                break;
+            default:
+                document.getElementById("res").innerHTML = "consonnat";
+        }
+
+        // simple calculator using switch----
+        let num1 = parseInt(prompt("Enter 1 No"))
+        let num2 = parseInt(prompt("Enter 2 No"))
+        let Operator = prompt("Enter a Operator")
+        switch(Operator) {
+            case '+':
+                document.getElementById("sub").innerHTML = num1 + num2 ;
+                break;
+            case '-':
+                document.getElementById("sub").innerHTML =  num1 - num2 ;
+                break;
+            case '*':
+                 document.getElementById("sub").innerHTML =  num1 * num2 ;
+                break;
+            case '/':
+               document.getElementById("sub").innerHTML =  num1 / num2 ;
+                break;
+            default :
+                document.write("invalid Operator");
+        }
+
+
+        // bill = 10000 above 20% discount , 5000 -- 10% , no discount
+        let bill = parseInt(prompt("Enter your amount"))
+        let discount;
+        if (bill >=10000)
+        {
+            discount = bill * 20 / 100;     
+       }
+       else if (bill >=5000)
+       {
+            discount = bill * 10 / 100;
+       }
+       else {
+        discount = 0;
+       }
+       let finalBill = bill - discount ;
+       document.write ("Bill amount = " + bill +"<br>");
+       document.write ("Discount amount = " + discount + "<br>");
+       document.write ("Final bill = " + finalBill);
+
+
+       // Months
+       let months = 5
+       switch(months){
+            case 1:
+                document.write("January");
+                break;
+            case 2:
+                document.write("February");
+                break;
+            case 3:
+                document.write("March");
+                break;
+            case 4:
+                document.write("April");
+                break;
+             case 5:
+                document.write("May");
+                break;
+            case 6:
+                document.write("June");
+                break;
+             case 7:
+                document.write("July");
+                break;
+            case 8:
+                document.write("August");
+                break;
+            case 9:
+                document.write("September");
+                break;
+            case 10:
+                document.write("Oct");
+                break;
+            case 11:
+                document.write("November");
+                break;
+             case 12:
+                document.write("December");
+                break;
+            default:
+                document.write("Invalid months");
+       }
+       // ternary --- ()?--- :----
+       let age = 12;
+       (age >= 18) ? console.log("eligible") : console.log("not eligible") 
+
+
+       // loops------------
+       // for, while, do while
+
+       // initilization , condition , iteration (++,--)
+       let tab = 6;
+       for(let i = 1; i<=10; i++ ){
+        document.write("<br>"+tab*i);
+       }
+
+        for(let i = 20; i>=11; i-- ){
+        document.write("<br>"+i);
+       }
+
+      document.write("<h2>Odd numbers: </h2> ")
+       for(let i = 1; i<=50; i++){
+            if(i%2 != 0){
+                document.write("<br>"+ i);
+            }
+       }
+        
+
+        // while loop ---------
+
+        let x = 1;
+        while(x<=15){
+            console.log(x);
+            x++;
+        }
+
+        // do while -------------
+
+        let y = 21;
+        do{
+            console.log(y);
+            y++;
+        }while(y<=30);
+
+
+        //find fatorial - 5 
+        var num = 10;
+        let fact = 1;
+        for (let i = 1 ;i<=num; i++){
+            fact*=i;
+        }
+        document.write("<h3>"+fact+"</h3>");
+
+
+        // sum of N number  
+         var numb = 10;
+        let sum = 0;
+        for (let i = 1 ;i<=numb ;i++){
+            sum+=i;
+        }
+        document.write("<h3>"+sum+"</h3>");
+    
+    
+
+        let alpha = "Strings";
+        let no = ["cat" , "dog" , "car" ,];
+        let html = "<ul>";
+        for (const x of no ) {
+               html+= `<li>${x}</li>`;
+        }
+         html+=`</ul>`; 
+         document.getElementById("ani").innerHTML = html;
+
+         function concat(){
+            let st1 = "hey";
+            let st2 = "hello";
+            let st3 = st1.concat(" ", st2);
+            document.getElementById("or").innerHTML = html;
+         }
+
+         function rep(){
+            let str = "heyyyy";
+            document.getElementById("or").innerHTML = str.replace('heyyyy','your name');
+         }
+         function myFunction() {
+        let text = document.getElementById("demo").innerHTML;
+        document.getElementById("demo").innerHTML =
+        text.toLowerCase();
+         }
+
+         let price = 25;
+         let VAT = 1.25;
+         let total = `Total: ${(price * (1 + VAT)).toFixed(2)}`;
+         document.getElementById("in").innerHTML = total ;
+            
+
+
+         // reverse a number using function-----
+         function reverseNumber(){
+            let num = parseInt(prompt("Enter a number"));
+             let rev = 0;
+             while(num > 0){
+                let rem = num % 10;
+                rev = rev * 10 + rem;
+                num = parseInt(num/10);
+             }
+             document.write("Reverse Number: " + rev);
+         }
+         reverseNumber();
+
+
+         // find factorial using function---
+         function num(){
+            let num = parseInt(prompt("number:"));
+            let fact = 1;
+           for (let i = 1 ;i<=num; i++){
+            fact*=i;
+         }
+        
+         document.write("<h1>"+fact+"</h1>");
+        }
+        num();
+    
+        //find max value into 5 numbers---
+        function findMax(){
+            let max = -Infinity;
+            for( i=0; i<arguments.length ; i++ ){
+                if (arguments [i]>max){
+                    max = arguments [i];
+                }
+            }
+            return max;
+        }    
+        document.getElementById("no").innerHTML ="max value= " + findMax(12,13,14,15,5);
+
+        //find average in 5 numbers using function---
+        function average(){
+           let a = 10;
+           let b = 20; 
+           let c = 30;
+           let d = 40;
+           let e = 50;
+           let f = 60;
+
+           let avg = (a + b + c + d + e + f)/ 5;
+           document.write("average: " + avg);
+        }
+        average();
+
+        // find min--
+        function findMin(){
+            let min = Infinity;
+            for(let i=0 ; i<arguments.length ;i++){
+                    if (arguments[i]<min){
+                        min = arguments[i];
+                    }
+            }
+            return min;
+        }
+       document.getElementById("minval").innerHTML ="min value= " + findMin(34,86,76,96);
+
+       
+      //find max Number using function
+      function findmax(){
+      let max = -Infinity;
+      for (let i = 0 ; i<arguments.length ; i++){
+        if (arguments[i]>max){
+            max = arguments[i];
+        }
+      }
+      return max;
+      }
+      documnet.getElementById("inx").innerHTML = "max value = " + findmax(10,30,50,80);
+
+      //find min number
+      function findMin(){
+        let min = Infinity;
+            for(let i=0 ; i<arguments.length ;i++){
+                    if (arguments[i]<min){
+                        min = arguments[i];
+            }
+        }
+        return min;
+      }
+      document.getElementById("onn").innerHTML = "min value = " + findmin(10,30,50,80);
+
+
+
+      function average(){
+        let num = 0;
+        for(let i = 0 ; i<arguments.length; i++){
+            num +=arguments[i];
+        }
+        let avg = num/arguments.length;
+        return avg;
+      }
+      document.getElementById("no").innerHTML = average(1,2,4,5);
+     </script> -->
+
+        
+        <script>
+            /*
+            // arrow function name and address
+            let detail = ( name , address ) =>{
+                document.write(`name : ${name} <br> address: ${address}`);
+            }
+    
+        detail( "Bhoomika ","Mumbai ");
+            */
+
+            // IN LOOP
+        //create a object
+        const person = {
+            name: "John",
+            age: 30,
+            city: "New York"
+        };
+        let text = "";
+        for(let x in person){
+            text += person[x] + " " ;
+        }; 
+        document.getElementById("dem").innerHTML = text;
+
+        // of
+        const fruits = {Bananas:300, Oranges:200, Apples:500};
+        let text1 = " ";
+        for (let [fruit, value] of Object.entries(fruits)) {
+            text1 += fruit + ": " + value + "<br>";
+        }
+        document.getElementById("mo").innerHTML = text1;
+
+        /*
+        const person1 ={
+            name : "jay",
+            age : 20,
+            city:"USA"
+        }
+        let text2 = " ";
+        for(let x in person1){
+            text2 += person1[x] + " ";
+        }
+        document.write("<h2>"+ text2 + "</h2>");
+        */
+
+       const pets = {cats:250 , dogs:250};
+       let text2 = " ";
+       for (let [pet, value] of Object.entries(pets)) {
+        text2 += pet + ": " + value +"<br>";
+
+       }
+       document.write(text2);
+        </script>
+
+
+</body>
+</html>
